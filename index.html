@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amma's Surprise — Imagine Store Mother's Day Giveaway 🎁</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --blush: #F2C4CC;
+  --rose: #E8839A;
+  --rose-dark: #C45A72;
+  --rose-deep: #8A3048;
+  --pink-bg: #FDF0F3;
+  --pink-light: #FFF5F7;
+  --cream: #FFFAF9;
+  --linen: #FFF2EE;
+  --ink: #2A1A20;
+  --muted: #8A6A72;
+  --warm: #D4956A;
+  --gold: #C9A04C;
+  --apple-grey: #86868B;
+  --apple-black: #1D1D1F;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  overflow-x: hidden;
+  font-size: 16px;
+}
+
+.ig-bar {
+  background: var(--rose-deep);
+  text-align: center;
+  padding: .55rem 1rem;
+  font-size: .7rem;
+  font-weight: 700;
+  color: var(--blush);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+.ig-bar a { color: var(--blush); text-decoration: none; }
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 3.5rem 1.5rem;
+  background:
+    radial-gradient(ellipse at 50% 80%, rgba(232,131,154,0.08) 0%, transparent 50%),
+    linear-gradient(180deg, var(--pink-bg) 0%, var(--pink-light) 40%, var(--cream) 100%);
+  z-index: 1;
+}
+
+.hero-logos {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  margin-bottom: .8rem;
+  animation: fadeIn .6s ease .2s both;
+}
+.hero-logos span {
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.hero-badge {
+  display: inline-block;
+  background: var(--rose);
+  color: #fff;
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: .35rem 1.3rem;
+  border-radius: 20px;
+  margin-bottom: 1.5rem;
+  animation: fadeIn .6s ease .3s both;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--ink);
+  margin-bottom: .3rem;
+  animation: fadeUp .7s ease .4s both;
+}
+.hero h1 .rose { color: var(--rose-dark); }
+.hero h1 .script { font-style: italic; font-weight: 400; }
+
+.hero-prize {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  background: rgba(232,131,154,0.08);
+  border: 1px solid rgba(232,131,154,0.15);
+  padding: .5rem 1.4rem;
+  border-radius: 4px;
+  margin: .8rem 0;
+  animation: fadeUp .7s ease .5s both;
+}
+.hero-prize span {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--rose-dark);
+}
+
+.hero-sub {
+  font-size: 1rem;
+  color: var(--muted);
+  max-width: 450px;
+  line-height: 1.7;
+  margin: .8rem 0 2.5rem;
+  animation: fadeUp .7s ease .6s both;
+}
+
+@keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+@keyframes fadeUp { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
+
+.surprise-card {
+  position: relative;
+  background: #fff;
+  border: 1px solid rgba(232,131,154,0.12);
+  border-radius: 12px;
+  padding: 2.5rem 2rem 2rem;
+  max-width: 520px;
+  width: 100%;
+  text-align: left;
+  box-shadow: 0 16px 48px rgba(196,90,114,0.06);
+  animation: cardPop .7s ease .75s both;
+}
+@keyframes cardPop {
+  from { opacity:0; transform:scale(.95) translateY(16px); }
+  to { opacity:1; transform:scale(1) translateY(0); }
+}
+
+.surprise-ribbon {
+  position: absolute;
+  top: -11px;
+  left: 24px;
+  background: var(--rose);
+  color: #fff;
+  font-size: .55rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: .25rem 1rem;
+  border-radius: 2px;
+}
+
+.surprise-body {
+  font-family: 'Caveat', cursive;
+  font-size: 1.3rem;
+  line-height: 1.7;
+  color: var(--ink);
+  margin-bottom: 1rem;
+}
+.surprise-body .hl { color: var(--rose-dark); font-weight: 600; }
+.surprise-body .warm { color: var(--warm); font-weight: 600; }
+
+.surprise-sign {
+  text-align: right;
+  font-family: 'Caveat', cursive;
+  font-size: 1.1rem;
+  color: var(--rose);
+}
+.surprise-footer {
+  margin-top: 1rem;
+  padding-top: .8rem;
+  border-top: 1px dashed rgba(232,131,154,0.15);
+  font-size: .75rem;
+  color: var(--muted);
+  text-align: center;
+  font-style: italic;
+}
+
+.section {
+  position: relative;
+  padding: 5rem 1.5rem;
+  z-index: 1;
+}
+.section-tag {
+  display: inline-block;
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--rose-dark);
+  margin-bottom: .5rem;
+}
+.section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 5.5vw, 2.6rem);
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: .5rem;
+}
+.section-desc {
+  font-size: .95rem;
+  color: var(--muted);
+  max-width: 450px;
+  line-height: 1.7;
+  margin-bottom: 2.2rem;
+}
+
+.plan-section {
+  background: var(--linen);
+  text-align: center;
+}
+.plan-timeline {
+  max-width: 460px;
+  margin: 0 auto;
+  position: relative;
+  padding-left: 2.2rem;
+}
+.plan-timeline::before {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 0;
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(180deg, var(--rose), var(--blush), var(--warm));
+}
+.plan-item {
+  position: relative;
+  padding: .8rem 0 1.8rem;
+  text-align: left;
+}
+.plan-dot {
+  position: absolute;
+  left: -2.2rem;
+  top: .9rem;
+  width: 16px; height: 16px;
+  border-radius: 50%;
+  background: var(--rose);
+  border: 3px solid var(--pink-bg);
+}
+.plan-time {
+  font-size: .65rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--rose-dark);
+  margin-bottom: .15rem;
+}
+.plan-title { font-size: 1rem; font-weight: 700; color: var(--ink); margin-bottom: .15rem; }
+.plan-text { font-size: .88rem; color: var(--muted); line-height: 1.6; }
+
+.extras-section { text-align: center; }
+.extras-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+.extra-card {
+  background: var(--pink-bg);
+  border: 1px solid rgba(232,131,154,0.06);
+  border-radius: 10px;
+  padding: 1.6rem 1.3rem;
+  text-align: center;
+  transition: all .3s ease;
+}
+.extra-card:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(196,90,114,0.06); background: #fff; }
+.extra-emoji { font-size: 1.6rem; margin-bottom: .4rem; display: block; }
+.extra-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: .95rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: .2rem;
+}
+.extra-card p { font-size: .82rem; color: var(--muted); line-height: 1.6; }
+
+.comment-section {
+  background: var(--linen);
+  text-align: center;
+}
+.comment-box {
+  background: #fff;
+  border: 1px solid rgba(232,131,154,0.08);
+  border-radius: 10px;
+  padding: 2rem 1.8rem;
+  max-width: 540px;
+  margin: 0 auto;
+  text-align: left;
+  box-shadow: 0 8px 28px rgba(196,90,114,0.04);
+}
+.c-user { display: flex; align-items: center; gap: .7rem; margin-bottom: 1.2rem; }
+.c-avatar {
+  width: 34px; height: 34px;
+  background: var(--rose);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: .65rem; color: #fff; font-weight: 700;
+}
+.c-handle { font-size: .88rem; font-weight: 700; color: var(--ink); }
+.c-text { font-size: .95rem; color: var(--ink); line-height: 1.85; margin-bottom: .8rem; }
+.c-text .tag { color: var(--rose-dark); font-weight: 600; }
+.c-hashtags { font-size: .75rem; color: var(--rose-dark); font-weight: 600; line-height: 1.8; opacity: .6; }
+
+.cta {
+  background: var(--rose-deep);
+  text-align: center;
+  padding: 4.5rem 1.5rem;
+  color: #fff;
+  position: relative;
+}
+.cta::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 2px;
+  background: linear-gradient(90deg, var(--rose), var(--blush), var(--rose));
+}
+.cta-icon { font-size: 2.5rem; margin-bottom: .8rem; display: block; }
+.cta h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.4rem, 5vw, 2rem);
+  color: var(--blush);
+  font-style: italic;
+  margin-bottom: .5rem;
+}
+.cta p { font-size: .92rem; color: rgba(255,255,255,0.4); max-width: 420px; margin: 0 auto 1.5rem; line-height: 1.7; }
+.cta-btn {
+  display: inline-block;
+  background: #fff;
+  color: var(--rose-deep);
+  font-weight: 700;
+  font-size: .82rem;
+  padding: .85rem 2.4rem;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: all .3s ease;
+}
+.cta-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.15); }
+
+.footer {
+  background: #1A0A10;
+  text-align: center;
+  padding: 1.2rem;
+}
+.footer a { font-size: .72rem; font-weight: 700; color: var(--rose); text-decoration: none; letter-spacing: 1.5px; }
+.footer .sub { font-size: .45rem; color: rgba(255,255,255,0.06); margin-top: .3rem; }
+
+.reveal { opacity:0; transform:translateY(20px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.visible { opacity:1; transform:translateY(0); }
+
+@media (max-width: 500px) {
+  .surprise-card { padding: 2rem 1.4rem 1.6rem; }
+  .extras-grid { grid-template-columns: 1fr 1fr; gap: .8rem; }
+}
+</style>
+</head>
+<body>
+
+<div class="ig-bar">🎁 <a href="https://instagram.com/ink__and__papers" target="_blank">@ink__and__papers</a></div>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="hero-logos">
+    <span>Imagine</span>
+    <span>·</span>
+    <span> Apple Premium Partner</span>
+  </div>
+  <div class="hero-badge">Mother's Day Surprise 💝✨</div>
+  <h1>Amma's <span class="script rose">Surprise</span></h1>
+
+  <div class="hero-prize">
+    <span>🎁 Win a Gift Hamper worth ₹20,000</span>
+  </div>
+
+  <p class="hero-sub">Imagine asked how I made Mother's Day special. Here's the surprise I'm planning — and why this ₹20,000 hamper would make it even more unforgettable.</p>
+
+  <div class="surprise-card">
+    <div class="surprise-ribbon">My Mother's Day Surprise</div>
+    <div class="surprise-body">
+      This Mother's Day, I'm doing something Amma would never expect. Because she expects <span class="hl">nothing</span>. She always says: <span class="warm">"I don't need anything, kanna."</span><br><br>
+      So I'm not asking. I'm just doing it.<br><br>
+      <span class="hl">Step 1:</span> I'm cooking breakfast for her. Yes, ME. The person who once burned water. I've been secretly learning to make <span class="warm">ven pongal</span> from YouTube. She doesn't know. It will either be the sweetest surprise or the funniest disaster. Either way — it's love.<br><br>
+      <span class="hl">Step 2:</span> I wrote her a letter. An actual handwritten letter on paper from @ink__and__papers — because she's old-school and she deserves words she can hold, not just read on a screen. ✉️<br><br>
+      <span class="hl">Step 3:</span> I'm giving her <span class="warm">the whole day off</span>. No cooking. No cleaning. No "Amma, where's my shirt?" She sits. She rests. She gets served for once.<br><br>
+      And if Imagine picks me? That <span class="hl">₹20,000 gift hamper</span> becomes Step 4 — the surprise within the surprise. The cherry on top of the ven pongal. 🎁
+    </div>
+    <div class="surprise-sign">— The son who's been watching pongal tutorials at 2 AM 🍳</div>
+    <div class="surprise-footer">🎬 Surprise status: in progress &nbsp;|&nbsp; Pongal confidence level: 40% but rising</div>
+  </div>
+</section>
+
+<!-- ═══ THE PLAN TIMELINE ═══ -->
+<section class="section plan-section">
+  <div class="section-tag">The Plan</div>
+  <h2>Mother's Day, Hour by Hour</h2>
+  <p class="section-desc" style="margin:0 auto 2.2rem;">The full surprise timeline — executed with love and questionable cooking skills:</p>
+
+  <div class="plan-timeline">
+    <div class="plan-item reveal">
+      <div class="plan-dot"></div>
+      <div class="plan-time">5:30 AM</div>
+      <div class="plan-title">Wake up before Amma</div>
+      <div class="plan-text">This alone is a miracle. She wakes up at 5:45. I need a 15-minute head start to get to the kitchen before she does. Setting 4 alarms.</div>
+    </div>
+    <div class="plan-item reveal">
+      <div class="plan-dot"></div>
+      <div class="plan-time">5:45 AM</div>
+      <div class="plan-title">Start the ven pongal</div>
+      <div class="plan-text">YouTube tutorial on one phone, recipe on the other. Ghee, cashews, pepper, curry leaves. I've rehearsed this in my head 12 times. The real thing might be different.</div>
+    </div>
+    <div class="plan-item reveal">
+      <div class="plan-dot"></div>
+      <div class="plan-time">6:15 AM</div>
+      <div class="plan-title">Make filter coffee</div>
+      <div class="plan-text">This one I can actually do. Not as good as hers — nothing ever will be — but the gesture matters. Served in her favourite steel tumbler.</div>
+    </div>
+    <div class="plan-item reveal">
+      <div class="plan-dot"></div>
+      <div class="plan-time">6:30 AM</div>
+      <div class="plan-title">The moment she walks in</div>
+      <div class="plan-text">Breakfast on the table. Coffee ready. Handwritten letter next to her plate. She'll cry. I'll cry. We'll pretend it's the steam from the pongal. Classic Tamil family moment.</div>
+    </div>
+    <div class="plan-item reveal">
+      <div class="plan-dot"></div>
+      <div class="plan-time">All Day</div>
+      <div class="plan-title">Her day off</div>
+      <div class="plan-text">No kitchen duty. No cleaning. No "Amma where's my—" anything. She rests. I handle everything. (Zomato is on standby for lunch, just in case.)</div>
+    </div>
+    <div class="plan-item reveal">
+      <div class="plan-dot"></div>
+      <div class="plan-time">Evening</div>
+      <div class="plan-title">The Imagine gift hamper (if I win!)</div>
+      <div class="plan-text">The ₹20,000 surprise within the surprise. She opens it. Eyes go wide. "This is too much, kanna." "No it isn't, Amma. It's not even close to enough." 🎁</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ EXTRAS ═══ -->
+<section class="section extras-section">
+  <div class="section-tag">The Extras</div>
+  <h2>Small Touches That Matter</h2>
+  <p class="section-desc" style="margin:0 auto 2.2rem;">The big surprise is the plan. But it's the small things she'll remember:</p>
+
+  <div class="extras-grid">
+    <div class="extra-card reveal">
+      <span class="extra-emoji">✉️</span>
+      <h3>The Handwritten Letter</h3>
+      <p>On real paper. With a pen. Words she can hold, fold, and keep in her almirah forever. Screens can't do this.</p>
+    </div>
+    <div class="extra-card reveal">
+      <span class="extra-emoji">☕</span>
+      <h3>Her Favourite Tumbler</h3>
+      <p>Not a fancy cup. The steel tumbler with the dent on the side. She's had it for 15 years. Coffee tastes right only in that one.</p>
+    </div>
+    <div class="extra-card reveal">
+      <span class="extra-emoji">🌸</span>
+      <h3>Flowers from the Market</h3>
+      <p>Not an online bouquet — the real kind. From the flower market at 6 AM. Jasmine strings. The Chennai way.</p>
+    </div>
+    <div class="extra-card reveal">
+      <span class="extra-emoji">📸</span>
+      <h3>A Photo Together</h3>
+      <p>We barely have recent photos together. This Mother's Day, I'm making sure we take one. Printed. Framed. Not just on a phone.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ COMMENT ═══ -->
+<section class="section comment-section">
+  <div class="section-tag">The Comment Drop</div>
+  <h2>My Entry</h2>
+  <p class="section-desc" style="margin:0 auto 2.2rem;">Here's my Mother's Day surprise story:</p>
+
+  <div class="comment-box reveal">
+    <div class="c-user">
+      <div class="c-avatar">P</div>
+      <div class="c-handle">@ink__and__papers</div>
+    </div>
+    <div class="c-text">
+      My Mother's Day surprise: I'm waking up at 5:30 AM (she wakes at 5:45 — I need a head start) to secretly cook her ven pongal. I've been watching YouTube tutorials at 2 AM for a week. Confidence level: 40% but rising. 🍳😂<br><br>
+      Breakfast on the table, filter coffee in her favourite dented steel tumbler, a handwritten letter next to her plate, jasmine from the flower market, and a full day off — no cooking, no cleaning, no "Amma where's my shirt?" She rests. I handle everything. (Zomato on standby, just in case.) 💛<br><br>
+      She'll say "this is too much." She always does. But it's not enough. It'll never be enough for everything she's done. And if <span class="tag">@imagineapplepr</span> picks me — that ₹20,000 hamper becomes the surprise within the surprise. 🎁✨<br><br>
+      #Apple #Tresor #MothersDay #ImagineStore #CelebrateMom #GiftOfLove
+    </div>
+    <div class="c-hashtags">
+      #MothersDay #ImagineStore #Apple #CelebrateMom #GiftOfLove #Tresor #ForAmma
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═══ -->
+<section class="cta">
+  <span class="cta-icon">🎁</span>
+  <h2>She deserves the surprise within the surprise.</h2>
+  <p>I'm cooking pongal at 5:30 AM, writing letters by hand, and building websites. Imagine, if effort was a currency — I'd buy her the whole store.</p>
+  <a href="https://instagram.com/imagineapplepr" target="_blank" class="cta-btn">Visit @imagineapplepr →</a>
+</section>
+
+<div class="ig-bar">🎁 Planned with love by <a href="https://instagram.com/ink__and__papers" target="_blank">@ink__and__papers</a></div>
+
+<div class="footer">
+  <a href="https://instagram.com/ink__and__papers" target="_blank">📸 @ink__and__papers</a>
+  <div class="sub">pongal confidence level: 40% — but love level: 100%</div>
+</div>
+
+<script>
+const revEls = document.querySelectorAll('.reveal');
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 80);
+      obs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12 });
+revEls.forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
